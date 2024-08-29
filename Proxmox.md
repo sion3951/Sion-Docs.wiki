@@ -163,6 +163,21 @@ Here is a list of mods I am using (for 1.21)
 `./startup`
 
 
+### To run
+
+Start the container and open the console.
+
+`root`
+
+`<your password>`
+
+`cd minecraftserver`
+
+`./ startup`
+
+
+
+
 
 ### Links to mods - 
 

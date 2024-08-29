@@ -1,5 +1,7 @@
 # This is how to install and set up proxmox, as well as the important things to know!
 
+# Need to make sure I fix the DHCP stuff, does need to be static but need to work out what is safe (maybe it is just guess something simple)
+
 ## Creating a Minecraft Java server with Proxmox
 
 ### Creating your container

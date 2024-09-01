@@ -1,5 +1,49 @@
 # This is how to install and set up proxmox, as well as the important things to know!
 
+## First Steps
+
+To begin you are going to need to download the latest version of [Proxmox](https://www.proxmox.com/en/downloads) VE.
+
+Next you need to "burn" the iso file to a startup disk creator (for [Rufus](https://rufus.ie/en/)), On linux
+
+`sudo apt update`
+`sudo apt install usb-creator-gtk`
+`usb-creator-gtk`
+
+You will need any USB stick that is over 8GB, both methods will delete all data on the USB stick.
+
+You will now need to boot from this USB stick on the PC you are intending to install proxmox (search how to get to boot menu on your motherboard/laptop make, you can try "F2", "F10", "F12" and "DEL" as these are common keys.
+
+You will need to have a PC to install Proxmox on, I would recommend doing this on a PC that is newer than 2017 unless you know what you are doing.
+
+You are going to need to have a Keyboard, Screen, Ethernet and Power plugged into this PC, a mouse is not needed.
+
+If you get an error when you are installing about intel VTD, you are going to have to work out how to turn on virtualisation support for your CPU in your Bios.
+
+## Now you have booted into the proxmox installer
+
+You are going to select "Install Proxmox VE (Graphical)
+
+Agree to the license terms
+
+Select the disk you want to install on _(next)_
+
+Set the time zone _(next)_
+
+You now need to set a password that you are going to remember (and if you intend to port forward the machine, you will need one that is secure) and an email address. _(next)_
+
+You should now be on the "Management Network Configuration" screen, this screen is very important. For now all we need to understand is that the IP address is the numbers that you are going to type into your web browser to access the server (for example 192.168.1.50, we can ignore the "/22" or any other value after the "/"). You need to make sure you remember the IP address.
+
+The Gateway and DNS Sever should be the IP address of your router (often 192.168.1.1) unless you know better.
+
+We need to change the "Hostname (FQDN)",  for now you can just replace the "exmaple" bit of text with your name, so it should look like "pve.<your name>.invalid". _(next)_
+
+Now you can press install.
+
+At this point you can unplug the keyboard and screen, leaving you with only power and Ethernet plugged in. (If you need to move the PC log in username "root" and the password you set and type "poweroff" and press "Enter", then turn it back on when you have it set up.
+
+To log in, you need to use a web browser (Such as Google Chrome), into the top bar you are going to type "<The IP address of the Proxmox PC>:8006" and use "root" as the username and your password. If you get an error saying the page is not secure, that is not a problem, click "advanced" and then proceed.
+
 # Need to make sure I fix the DHCP stuff, does need to be static but need to work out what is safe (maybe it is just guess something simple)
 
 ## Creating a Minecraft Java server with Proxmox

@@ -62,7 +62,7 @@ We can add a "CT ID" but this is not necessary, the default will suffice.
 
 We also need to create a host name, we will call ours "minecraft server".
 
-Next we need to type in our password for proxmox. _(next)_
+Next we need to type in a password for the proxmox container, this can be any text comprised of letters that you will remember. _(next)_
 
 Now we need to select our container template, we are going to use the latest available version of Ubuntu LTS. _(next)_
 

@@ -24,7 +24,7 @@ If you get an error when you are installing about intel VTD, you are going to ha
 
 ## Now you have booted into the proxmox installer
 
-You are going to select "Install Proxmox VE (Graphical)
+You are going to select "Install Proxmox VE (Graphical)"
 
 Agree to the license terms
 

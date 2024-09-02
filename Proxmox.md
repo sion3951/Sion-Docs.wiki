@@ -7,7 +7,9 @@ To begin you are going to need to download the latest version of [Proxmox](https
 Next you need to "burn" the iso file to a startup disk creator (for [Rufus](https://rufus.ie/en/)), On linux
 
 `sudo apt update`
+
 `sudo apt install usb-creator-gtk`
+
 `usb-creator-gtk`
 
 You will need any USB stick that is over 8GB, both methods will delete all data on the USB stick.

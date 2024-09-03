@@ -38,7 +38,7 @@ You should now be on the "Management Network Configuration" screen, this screen 
 
 The Gateway and DNS Sever should be the IP address of your router (often 192.168.1.1) unless you know better.
 
-We need to change the "Hostname (FQDN)",  for now you can just replace the "exmaple" bit of text with your name, so it should look like "pve.<your name>.invalid". _(next)_
+We need to change the "Hostname (FQDN)",  for now you can just replace the "exmaple" bit of text with your name, so it should look like "pve."<your name>".invalid". _(next)_
 
 Now you can press install.
 

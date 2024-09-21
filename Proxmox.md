@@ -199,7 +199,7 @@ Here is a list of mods I am using (for 1.21)
 
 ### Content Creation Mods
 
-`wget https://cdn.modrinth.com/data/4das1Fjq/versions/QP5RLOnl/flashback-0.9.0.jar`
+`wget https://cdn.modrinth.com/data/Nv2fQJo5/versions/3JKfe0Pj/replaymod-1.21-2.6.19.jar`
 
 `wget https://cdn.modrinth.com/data/t5wuYk45/versions/jVwm5ULD/tweakeroo-fabric-1.21.1-0.21.50.jar`
 

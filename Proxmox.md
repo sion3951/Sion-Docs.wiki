@@ -211,6 +211,8 @@ Here is a list of mods I am using (for 1.21)
 
 `wget https://cdn.modrinth.com/data/GcWjdA9I/versions/CQI1MTlR/malilib-fabric-1.21.1-0.21.0.jar`
 
+`wget https://cdn.modrinth.com/data/UMxybHE8/versions/iChigeli/minihud-fabric-1.21.1-0.32.50.jar`
+
 
 ### List of commands for copy pasting - 
 
